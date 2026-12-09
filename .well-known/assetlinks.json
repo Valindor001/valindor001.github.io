@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.valindor001.codigorojo",
+      "sha256_cert_fingerprints": ["88:25:29:4E:43:40:65:1D:9D:E2:0A:31:A7:31:EB:AF:FD:E8:6C:4A:AD:8D:15:53:37:18:95:8A:69:FD:F6:E9"]
+    }
+  }
+]
