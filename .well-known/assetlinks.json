@@ -12,7 +12,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.valindor001.centinela3d",
-      "sha256_cert_fingerprints": ["88:25:29:4E:43:40:65:1D:9D:E2:0A:31:A7:31:EB:AF:FD:E8:6C:4A:AD:8D:15:53:37:18:95:8A:69:FD:F6:E9"]
+      "sha256_cert_fingerprints": ["07:30:5D:9F:75:6B:89:C5:F2:11:5D:5B:4D:BA:0A:8B:AD:11:E9:80:BD:6C:04:A8:14:09:2F:42:E3:D7:55:0C"]
     }
   },
   {
@@ -20,7 +20,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.valindor001.bastion",
-      "sha256_cert_fingerprints": ["88:25:29:4E:43:40:65:1D:9D:E2:0A:31:A7:31:EB:AF:FD:E8:6C:4A:AD:8D:15:53:37:18:95:8A:69:FD:F6:E9"]
+      "sha256_cert_fingerprints": ["07:30:5D:9F:75:6B:89:C5:F2:11:5D:5B:4D:BA:0A:8B:AD:11:E9:80:BD:6C:04:A8:14:09:2F:42:E3:D7:55:0C"]
     }
   },
   {
@@ -28,7 +28,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.valindor001.llavemaestra",
-      "sha256_cert_fingerprints": ["88:25:29:4E:43:40:65:1D:9D:E2:0A:31:A7:31:EB:AF:FD:E8:6C:4A:AD:8D:15:53:37:18:95:8A:69:FD:F6:E9"]
+      "sha256_cert_fingerprints": ["07:30:5D:9F:75:6B:89:C5:F2:11:5D:5B:4D:BA:0A:8B:AD:11:E9:80:BD:6C:04:A8:14:09:2F:42:E3:D7:55:0C"]
     }
   }
 ]
